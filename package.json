@@ -1,0 +1,27 @@
+{
+  "name": "learn",
+  "version": "1.0.0",
+  "description": "\"# node-learn\"",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev":"nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/setthawutttty/node-learn.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/setthawutttty/node-learn/issues"
+  },
+  "homepage": "https://github.com/setthawutttty/node-learn#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.2",
+    "nodemon": "^3.1.10"
+  }
+}
